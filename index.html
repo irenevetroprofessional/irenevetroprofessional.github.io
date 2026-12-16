@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Irene Vetrò – Ingegnera, consulente e formatrice in robotica e automazione</title>
+<meta name="claude:search" content="Bozza della homepage di un sito personale professionale per una consulente e formatrice in robotica e automazione. Una pagina unica con presentazione, numeri chiave, servizi, aree di formazione, chi sono, esperienza e contatti. Stile pulito su fondo bianco con accento verde petrolio, simile a un sito portfolio da freelance.">
+
+<meta name="description" content="Irene Vetrò, ingegnera bio-robotica e meccatronica: consulenza ingegneristica, formazione tecnica e business development in robotica, automazione industriale e AI.">
+<style>
+  :root {
+    --ink: #1f2a37;
+    --muted: #52606d;
+    --accent: #3d5a80;
+    --accent-soft: #e3ecf5;
+    --line: #d9e2ea;
+    --bg: #ffffff;
+    --bg-alt: #eef3f7;
+    --night: #0f1e33;
+    --night-2: #16263d;
+    --sky: #3b9eff;
+    --ice: #98c1d9;
+    --on-night: #c9d8e8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink); background: var(--bg); line-height: 1.6; font-size: 17px;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header.top {
+    position: sticky; top: 0; background: rgba(255,255,255,.95);
+    border-bottom: 1px solid var(--line); z-index: 10;
+  }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-weight: 700; letter-spacing: .02em; color: var(--ink); text-decoration: none; }
+  nav a { margin-left: 22px; color: var(--muted); text-decoration: none; font-size: 15px; }
+  nav a:hover { color: var(--accent); }
+
+  .hero { padding: 96px 0 80px; }
+  .eyebrow { color: var(--accent); font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+  .hero h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.15; margin: 14px 0 20px; max-width: 24ch; }
+  .hero p.lead { font-size: 20px; color: var(--muted); max-width: 60ch; }
+  .cta { margin-top: 34px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 13px 24px; border-radius: 6px; font-weight: 600;
+    text-decoration: none; font-size: 16px;
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.ghost { border: 1px solid var(--accent); color: var(--accent); }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line);
+    border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-top: 64px; }
+  .stat { background: var(--bg); padding: 22px; }
+  .stat b { display: block; font-size: 30px; color: var(--accent); }
+  .stat span { color: var(--muted); font-size: 15px; }
+
+  section { padding: 80px 0; }
+  section.alt { background: var(--bg-alt); }
+  h2 { font-size: 32px; margin-bottom: 14px; }
+  .intro { color: var(--muted); max-width: 64ch; margin-bottom: 40px; }
+
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+  .card { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 28px; }
+  .card h3 { font-size: 20px; margin-bottom: 10px; }
+  .card p { color: var(--muted); font-size: 16px; }
+  .card ul { margin: 12px 0 0 18px; color: var(--muted); font-size: 16px; }
+
+  .tag { display: inline-block; background: var(--accent-soft); color: var(--accent);
+    font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 20px; margin-bottom: 12px; }
+
+  .about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: start; }
+  .about p { margin-bottom: 16px; }
+  .facts { list-style: none; }
+  .facts li { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
+  .facts li:first-child { padding-top: 0; }
+  .facts b { display: block; }
+  .facts span { color: var(--muted); }
+
+  .clients { display: flex; flex-wrap: wrap; gap: 12px 34px; color: var(--muted); font-weight: 600; font-size: 18px; }
+
+  .timeline { list-style: none; border-left: 2px solid var(--line); padding-left: 24px; }
+  .timeline li { margin-bottom: 26px; position: relative; }
+  .timeline li::before { content: ""; position: absolute; left: -31px; top: 8px; width: 12px; height: 12px;
+    border-radius: 50%; background: var(--accent); }
+  .timeline .when { color: var(--accent); font-size: 14px; font-weight: 600; }
+  .timeline .what { font-weight: 600; }
+  .timeline .where { color: var(--muted); font-size: 16px; }
+
+  .contact { text-align: center; }
+  .contact .intro { margin: 0 auto 32px; }
+  .contact-links { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+  @media (max-width: 860px) {
+    nav { display: none; }
+    .grid3, .grid2, .about { grid-template-columns: 1fr; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .hero { padding: 64px 0 56px; }
+    section { padding: 60px 0; }
+  }
+
+  header.top { background: var(--night); border-bottom-color: #22344d; }
+  header.top .brand { color: #fff; }
+  header.top nav a { color: var(--on-night); }
+  header.top nav a:hover { color: #fff; }
+  .hero { background: var(--night); color: #fff; }
+  .hero .eyebrow { color: var(--sky); }
+  .hero p.lead { color: var(--on-night); }
+  .hero .btn.primary { background: var(--sky); color: var(--night); }
+  .hero .btn.ghost { border-color: var(--ice); color: #fff; }
+  .hero .wrap { position: relative; }
+  .hero-grid > div { padding-right: 150px; }
+  .portrait { position: absolute; top: -48px; right: 24px; width: 110px; height: 110px; border-radius: 50%;
+    object-fit: cover; object-position: center 20%; border: 3px solid var(--ice); background: #fff; }
+  .hero .stats { background: #22344d; border-color: #22344d; }
+  .hero .stat { background: var(--night-2); }
+  .hero .stat b { color: var(--sky); }
+  .hero .stat span { color: var(--on-night); }
+  .contact { background: var(--night) !important; color: #fff; }
+  .contact .intro, .contact p { color: var(--on-night) !important; }
+  .contact .btn.primary { background: var(--sky); color: var(--night); }
+  footer { background: var(--bg-alt); }
+  @media (max-width: 860px) {
+    .hero-grid > div { padding-right: 0; }
+    .portrait { position: static; width: 72px; height: 72px; display: block; margin-bottom: 20px; }
+    .hero-grid { display: flex; flex-direction: column-reverse; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">Irene Vetrò</a>
+    <nav>
+      <a href="#servizi">Servizi</a>
+      <a href="#formazione">Corsi</a>
+      <a href="#chi-sono">Chi sono</a>
+      <a href="#esperienza">Esperienza</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+      <div>
+      <div class="eyebrow">Ingegnera e formatrice</div>
+      <h1>Aiuto aziende, centri di ricerca, università e scuole a portare AI, robotica e automazione nel loro lavoro</h1>
+      <p class="lead">Sono Irene Vetrò, ingegnera bio-robotica e meccatronica. Offro consulenza tecnica e per lo sviluppo del business, creo academy strutturate e progetto corsi su misura per team tecnici e manageriali.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contatti">Parliamo del tuo progetto</a>
+        <a class="btn ghost" href="#servizi">Scopri i servizi</a>
+      </div>
+      </div>
+      <img class="portrait" src="img/irene-vetro.jpg" alt="Ritratto di Irene Vetrò" width="440" height="420">
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>10+</b><span>anni di esperienza</span></div>
+        <div class="stat"><b>1.000+</b><span>ore di formazione erogate</span></div>
+        <div class="stat"><b>900+</b><span>professioniste e professionisti formati</span></div>
+        <div class="stat"><b>30+</b><span>clienti in un anno di attività freelance</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servizi" class="alt">
+    <div class="wrap">
+      <h2>Servizi</h2>
+      <p class="intro">Un'unica interlocutrice che unisce competenza tecnica, gestione di progetto e capacità di insegnare.</p>
+      <div class="grid2">
+        <div class="card">
+          <span class="tag">Consulenza tecnica</span>
+          <h3>Consulenza tecnica e ingegneristica</h3>
+          <p>Dall'analisi dei requisiti al collaudo: progetto architetture di sistema, software di controllo e integrazione per progetti di automazione, robotica, test e acquisizione dati.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Business</span>
+          <h3>Consulenza per lo sviluppo del business</h3>
+          <p>Affianco le aziende tecnologiche nelle attività di pre-vendita e sviluppo commerciale: analisi dei bisogni di clienti, proposte di soluzione, progetti pilota.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Academy</span>
+          <h3>Creazione di academy strutturate</h3>
+          <p>Progetto academy aziendali complete: offerta formativa, business plan, partnership con aziende del territorio e università, eventi e workshop.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Corsi aziendali</span>
+          <h3>Corsi aziendali su misura</h3>
+          <p>Architettura di progetti software in LabVIEW, programmazione Python, formazione su AI e Big Data, pensati per tecnici e tecniche, ingegneri e ingegnere, manager.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="formazione">
+    <div class="wrap">
+      <h2>Corsi</h2>
+      <p class="intro">I corsi che erogo per aziende, ITS e università, in aula, in azienda o online. Ogni percorso si adatta al livello di partenza di chi partecipa.</p>
+      <div class="grid3">
+        <div class="card">
+          <h3>Sistemi di automazione industriale</h3>
+          <p>Architetture, protocolli e componenti dell'automazione in fabbrica, dai PLC all'Industrial IoT.</p>
+        </div>
+        <div class="card">
+          <h3>Robotica industriale e collaborativa</h3>
+          <p>Programmazione di bracci robotici industriali e collaborativi, simulazione e sicurezza.</p>
+        </div>
+        <div class="card">
+          <h3>Programmazione LabVIEW</h3>
+          <p>Programmazione grafica in linguaggio G, dai fondamenti all'architettura di progetti complessi.</p>
+        </div>
+        <div class="card">
+          <h3>Programmazione Python</h3>
+          <p>Python applicato all'ingegneria: automazione di attività, analisi dati e integrazione con altri sistemi.</p>
+        </div>
+        <div class="card">
+          <h3>AI &amp; Big Data Management</h3>
+          <p>Come raccogliere, gestire e valorizzare i dati aziendali con strumenti di intelligenza artificiale.</p>
+        </div>
+        <div class="card">
+          <h3>AI e Robotica</h3>
+          <p>L'intelligenza artificiale applicata ai robot: percezione, decisione e nuove applicazioni.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="chi-sono" class="alt">
+    <div class="wrap about">
+      <div>
+        <h2>Chi sono</h2>
+        <p>Sono un'ingegnera con oltre dieci anni di esperienza tra ricerca, industria e formazione. Ho iniziato nella ricerca pubblica, lavorando alla robotica chirurgica in un progetto europeo; poi sono passata all'industria, in Italia e a Londra, su progetti di test e automazione per l'automotive elettrico e il mondo accademico.</p>
+        <p>Dal 2021 lavoro in proprio e collaboro con multinazionali e PMI della robotica e dell'automazione industriale, prestigiose università di management, università e centri di ricerca pubblici.</p>
+        <p>Credo che la tecnologia debba essere accessibile a tutte e tutti: per questo mi impegno nella promozione delle discipline STEM e dell'empowerment femminile nel settore tecnologico, anche nel Consiglio di Amministrazione di Donne4.0.</p>
+      </div>
+      <ul class="facts">
+        <li><b>NI Certified LabVIEW Architect (CLA)</b><span>National Instruments</span></li>
+        <li><b>Istruttrice professionale certificata</b><span>Iscritta all'Albo degli Ingegneri</span></li>
+        <li><b>Co-autrice di "Robot e cobot nell'impresa e nella scuola"</b><span>FrancoAngeli</span></li>
+        <li><b>Docente</b><span>In università di management e nel Master "Digital Experience 4.0 &amp; Innovation Management"</span></li>
+        <li><b>Laurea magistrale in Ingegneria Robotica e Meccatronica</b><span>Politecnico di Torino · Triennale in Ingegneria Biomedica</span></li>
+        <li><b>Lingue</b><span>Italiano, inglese fluente, francese base</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="esperienza">
+    <div class="wrap">
+      <h2>Esperienza</h2>
+      <p class="intro">Collaboro con:</p>
+      <div class="clients">
+        <span>Multinazionali della robotica e dell'automazione</span><span>PMI dell'automazione industriale</span>
+        <span>Università di management</span><span>Università e centri di ricerca pubblici</span><span>ITS</span>
+      </div>
+      <ul class="timeline" style="margin-top:48px">
+        <li><div class="when">2021 – oggi</div><div class="what">Fondatrice e consulente</div><div class="where">Formazione tecnica e consulenza ingegneristica freelance · Italia</div></li>
+        <li><div class="when">2019 – 2021</div><div class="what">Ingegnera di sistema</div><div class="where">Austin Consultants · Londra</div></li>
+        <li><div class="when">2016 – 2019</div><div class="what">Ingegnera di applicazioni</div><div class="where">Emerson, National Instruments · Milano</div></li>
+        <li><div class="when">2015 – 2016</div><div class="what">Ingegnera R&amp;D, robotica chirurgica</div><div class="where">Scuola Superiore Sant'Anna · Pisa</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contatti" class="alt contact">
+    <div class="wrap">
+      <h2>Parliamo del tuo progetto</h2>
+      <p class="intro">Hai un progetto di automazione, un percorso formativo da costruire o un'idea da validare? Scrivimi e ne parliamo.</p>
+      <div class="contact-links">
+        <a class="btn primary" href="mailto:irenevetro.professional@gmail.com">Scrivimi un'email</a>
+      </div>
+      <p style="margin-top:16px;color:var(--muted);font-size:15px">irenevetro.professional@gmail.com</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Irene Vetrò · P.IVA 02665830069</span>
+    <span><a href="https://www.linkedin.com/in/irene-vetro/" target="_blank" rel="noopener">LinkedIn</a> · Privacy policy (in arrivo)</span>
+  </div>
+</footer>
+
+</body>
+</html>
