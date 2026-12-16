@@ -132,6 +132,14 @@
     .portrait { position: static; width: 72px; height: 72px; display: block; margin-bottom: 20px; }
     .hero-grid { display: flex; flex-direction: column-reverse; }
   }
+  .mepa { display: flex; gap: 24px; align-items: center; background: var(--night); color: #fff;
+    border-radius: 10px; padding: 28px 32px; margin-bottom: 28px; border-left: 0; }
+  .mepa-badge { flex: none; width: 92px; height: 92px; border-radius: 50%; background: var(--sky); color: var(--night);
+    display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 22px; }
+  .mepa h3 { font-size: 21px; margin-bottom: 6px; color: #fff; }
+  .mepa p { color: var(--on-night); font-size: 16px; }
+  .mepa b { color: #fff; }
+  @media (max-width: 600px) { .mepa { flex-direction: column; align-items: flex-start; padding: 24px; } .mepa-badge { width: 64px; height: 64px; font-size: 17px; } }
 </style>
 </head>
 <body>
@@ -178,6 +186,13 @@
     <div class="wrap">
       <h2>Servizi</h2>
       <p class="intro">Un'unica interlocutrice che unisce competenza tecnica, gestione di progetto e capacità di insegnare.</p>
+      <div class="mepa">
+        <div class="mepa-badge">MePA</div>
+        <div>
+          <h3>Per scuole, università ed enti pubblici</h3>
+          <p>Sono fornitrice abilitata sul MePA, il Mercato elettronico della Pubblica Amministrazione, per i <b>servizi di formazione</b>. Le amministrazioni possono coinvolgermi invitandomi alle loro richieste di offerta (RdO) sulla piattaforma.</p>
+        </div>
+      </div>
       <div class="grid2">
         <div class="card">
           <span class="tag">Consulenza tecnica</span>
