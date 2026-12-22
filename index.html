@@ -4,192 +4,167 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Irene Vetrò – Ingegnera, consulente e formatrice in robotica e automazione</title>
-<meta name="claude:search" content="Sito personale professionale di una consulente e formatrice in robotica, automazione e AI. Una pagina unica con numeri chiave, servizi di consulenza, formazione e business development, testimonianze, una breve presentazione e contatti. Stile pulito, blu notte e azzurro su fondo bianco.">
+<meta name="claude:search" content="Sito personale professionale di una consulente e formatrice in robotica, automazione e AI. Una pagina unica con numeri chiave, servizi di consulenza, formazione e business development, testimonianze, una breve presentazione e contatti. Stile grafico in melanzana, corallo e crema, con ritratti a puntini.">
 
 <meta name="description" content="Consulenza tecnica, formazione e business development in robotica, automazione e AI per aziende, ITS, scuole, università e centri di ricerca. Irene Vetrò, ingegnera e formatrice.">
+<link rel="icon" type="image/svg+xml" href="img/icona.svg">
+<meta name="theme-color" content="#fff4e7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=Space+Grotesk:wght@500..700&display=swap">
 <style>
-  :root {
-    --ink: #1f2a37;
-    --muted: #52606d;
-    --accent: #3d5a80;
-    --accent-soft: #e3ecf5;
-    --line: #d9e2ea;
-    --bg: #ffffff;
-    --bg-alt: #eef3f7;
-    --night: #0f1e33;
-    --night-2: #16263d;
-    --sky: #3b9eff;
-    --ice: #98c1d9;
-    --on-night: #c9d8e8;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    color: var(--ink); background: var(--bg); line-height: 1.6; font-size: 17px;
-  }
-  a { color: var(--accent); }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-
-  header.top {
-    position: sticky; top: 0; background: rgba(255,255,255,.95);
-    border-bottom: 1px solid var(--line); z-index: 10;
-  }
-  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-  .brand { font-weight: 700; letter-spacing: .02em; color: var(--ink); text-decoration: none; }
-
-  .hero { padding: 96px 0 80px; }
-  .eyebrow { color: var(--accent); font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
-  .hero h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.15; margin: 14px 0 20px; max-width: 24ch; }
-  .hero p.lead { font-size: 20px; color: var(--muted); max-width: 60ch; }
-  .cta { margin-top: 34px; display: flex; gap: 14px; flex-wrap: wrap; }
-  .btn {
-    display: inline-block; padding: 13px 24px; border-radius: 6px; font-weight: 600;
-    text-decoration: none; font-size: 16px;
-  }
-  .btn.primary { background: var(--accent); color: #fff; }
-  .btn.ghost { border: 1px solid var(--accent); color: var(--accent); }
-
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line);
-    border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-top: 64px; }
-  .stat { background: var(--bg); padding: 22px; }
-  .stat b { display: block; font-size: 30px; color: var(--accent); }
-  .stat span { color: var(--muted); font-size: 15px; }
-
-  section { padding: 80px 0; }
-  section.alt { background: var(--bg-alt); }
-  h2 { font-size: 32px; margin-bottom: 14px; }
-  .intro { color: var(--muted); max-width: 64ch; margin-bottom: 40px; }
-
-  .grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-  .about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: start; }
-  .about p { margin-bottom: 16px; }
-  .facts { list-style: none; }
-  .facts li { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
-  .facts li:first-child { padding-top: 0; }
-  .facts b { display: block; }
-  .facts span { color: var(--muted); }
-
-  .contact { text-align: center; }
-  .contact .intro { margin: 0 auto 32px; }
-  .contact-links { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
-
-  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 14px; }
-  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
-
-  @media (max-width: 860px) {
-    .grid2, .about { grid-template-columns: 1fr; }
-    .stats { grid-template-columns: repeat(2, 1fr); }
-    .hero { padding: 64px 0 56px; }
-    section { padding: 60px 0; }
-  }
-
-  header.top { background: var(--night); border-bottom-color: #22344d; }
-  header.top .brand { color: #fff; }
-  .hero { background: var(--night); color: #fff; }
-  .hero .eyebrow { color: var(--sky); }
-  .hero p.lead { color: var(--on-night); }
-  .hero .btn.primary { background: var(--sky); color: var(--night); }
-  .hero .btn.ghost { border-color: var(--ice); color: #fff; }
-  .hero .wrap { position: relative; }
-  .hero-grid > div { padding-right: 150px; }
-  .portrait { position: absolute; top: -48px; right: 24px; width: 110px; height: 110px; border-radius: 50%;
-    object-fit: cover; object-position: center 20%; border: 3px solid var(--ice); background: #fff; }
-  .hero .stats { background: #22344d; border-color: #22344d; }
-  .hero .stat { background: var(--night-2); }
-  .hero .stat b { color: var(--sky); }
-  .hero .stat span { color: var(--on-night); }
-  .contact { background: var(--night) !important; color: #fff; }
-  .contact .intro, .contact p { color: var(--on-night) !important; }
-  .contact .btn.primary { background: var(--sky); color: var(--night); }
-  footer { background: var(--bg-alt); }
-  @media (max-width: 860px) {
-    .hero-grid > div { padding-right: 0; }
-    .portrait { position: static; width: 72px; height: 72px; display: block; margin-bottom: 20px; }
-    .hero-grid { display: flex; flex-direction: column-reverse; }
-  }
-  .mepa { display: flex; gap: 24px; align-items: center; background: var(--night); color: #fff;
-    border-radius: 10px; padding: 28px 32px; margin-top: 32px; }
-  .mepa-badge { flex: none; width: 92px; height: 92px; border-radius: 50%; background: var(--sky); color: var(--night);
-    display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 22px; }
-  .mepa h3 { font-size: 21px; margin-bottom: 6px; color: #fff; }
-  .mepa p { color: var(--on-night); font-size: 16px; }
-  .mepa b { color: #fff; }
-  @media (max-width: 600px) { .mepa { flex-direction: column; align-items: flex-start; padding: 24px; } .mepa-badge { width: 64px; height: 64px; font-size: 17px; } }
-  .quotes { columns: 2; column-gap: 22px; }
-  .quote { break-inside: avoid; background: var(--bg); border: 1px solid var(--line); border-radius: 8px;
-    padding: 28px; margin: 0 0 22px; }
-  .quote blockquote { font-size: 16px; color: var(--ink); line-height: 1.65; }
-  .quote figcaption { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; }
-  .quote figcaption a { font-weight: 700; text-decoration: none; display: block; }
-  .quote figcaption span { color: var(--muted); font-size: 14px; }
-  @media (max-width: 860px) { .quotes { columns: 1; } }
-  .icon { width: 48px; height: 48px; border-radius: 10px; background: var(--accent-soft); color: var(--accent);
-    display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
-  .contact .btn.ghost { border-color: var(--ice); color: #fff; }
-
-  /* Menu */
+  :root { color-scheme: light;
+    --bg: #fff4e7; --paper: #fffcf7; --tint: #ffd9cb; --deep: #35143a; --deep-2: #4a2150; --on-deep: #f0dfe6;
+    --accent: #ff5f49; --on-accent: #2b0f2f; --ink: #2b0f2f; --muted: #674c68; --line: #ead3c6;
+    --motif: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20260%20260%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%2078h28M34%2078V62M34%2058L48%2034M52%2032l20%208M72%2040l10-6M72%2040l4%2011%22/%3E%3Ccircle%20cx%3D%2234%22%20cy%3D%2260%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2232%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2240%22%20r%3D%223%22/%3E%3Cg%20transform%3D%22translate%28150%2028%29%22%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2244%22%20height%3D%2244%22%20rx%3D%226%22/%3E%3Crect%20x%3D%2223%22%20y%3D%2223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%223%22/%3E%3Cpath%20d%3D%22M20%2010V2M32%2010V2M44%2010V2M20%2062v-8M32%2062v-8M44%2062v-8M10%2020H2M10%2032H2M10%2044H2M62%2020h-8M62%2032h-8M62%2044h-8%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2858%20178%29%22%3E%3Ccircle%20r%3D%2212%22/%3E%3Ccircle%20r%3D%2226%22%20stroke-dasharray%3D%2210.4%2010%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22butt%22/%3E%3Ccircle%20r%3D%2221%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28146%20150%29%22%3E%3Cpath%20d%3D%22M4%2026l38-18%2038%2018-38%2018zM18%2034v20c0%206%2011%2011%2024%2011s24-5%2024-11V34M80%2026v24%22/%3E%3C/g%3E%3Cg%20fill%3D%22%23000%22%20stroke%3D%22none%22%3E%3Ccircle%20cx%3D%22116%22%20cy%3D%22116%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22116%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%22142%22%20cy%3D%22116%22%20r%3D%222%22/%3E%3Ccircle%20cx%3D%22238%22%20cy%3D%22124%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%22122%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22238%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%22134%22%20cy%3D%22238%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%22236%22%20cy%3D%22240%22%20r%3D%223%22/%3E%3C/g%3E%3C/svg%3E"); }
+  * { box-sizing: border-box; margin: 0; padding: 0; min-width: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
+  body { font: 500 17px/1.6 "Manrope", system-ui, sans-serif; color: var(--ink); background: var(--bg); overflow-x: clip; }
+  h1, h2, h3, h4, .brand, .stat b, .big { font-family: "Space Grotesk", system-ui, sans-serif; letter-spacing: -.02em; }
+  a { color: inherit; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 104px 0; position: relative; }
+  h2 { font-size: clamp(34px, 4.6vw, 52px); line-height: 1.05; margin-bottom: 18px; font-weight: 700; text-wrap: balance; }
+  .intro { color: var(--muted); max-width: 60ch; margin-bottom: 48px; }
+  /* Motivo con gli elementi del lavoro di Irene */
+  .motif { isolation: isolate; overflow: hidden; }
+  .motif::before { content: ""; position: absolute; inset: 0; z-index: -1; background: currentColor; opacity: .075; pointer-events: none;
+    -webkit-mask: var(--motif) 0 0 / 260px; mask: var(--motif) 0 0 / 260px; }
+  /* Testata e menu */
+  header.top { position: sticky; top: 0; z-index: 10; background: var(--bg); color: var(--ink); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 20px; text-decoration: none; }
+  .brand svg { width: 42px; height: 42px; flex: none; }
+  .mark-bg { fill: var(--deep); } .mark-l { stroke: #fff; } .mark-j { fill: var(--accent); } .mark-g { stroke: var(--accent); }
   .menu-toggle, .sub-toggle { background: none; border: 0; color: inherit; font: inherit; cursor: pointer; }
-  .menu-toggle { display: none; width: 44px; height: 44px; margin-right: -9px; color: #fff; align-items: center; justify-content: center; }
+  .menu-toggle { display: none; width: 44px; height: 44px; margin-right: -9px; align-items: center; justify-content: center; }
   .menu-toggle .cross, .menu-toggle[aria-expanded="true"] .bars { display: none; }
   .menu-toggle[aria-expanded="true"] .cross { display: inline; }
-  #menu { display: flex; align-items: center; gap: 26px; font-size: 15px; color: var(--on-night); }
-  #menu a { color: inherit; text-decoration: none; }
-  #menu a:hover, .sub-toggle:hover { color: #fff; }
-  #menu :focus-visible, .menu-toggle:focus-visible { outline: 2px solid var(--sky); outline-offset: 4px; border-radius: 4px; }
+  #menu { display: flex; align-items: center; gap: 30px; font-size: 16px; font-weight: 600; }
+  #menu a { text-decoration: none; }
+  #menu > a:hover, .sub-toggle:hover { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; }
   .has-sub { position: relative; }
-  .sub-toggle { display: flex; align-items: center; gap: 4px; height: 64px; }
+  .sub-toggle { display: flex; align-items: center; gap: 4px; height: 72px; }
   .sub-toggle svg { transition: transform .15s; }
   .sub-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
-  .sub { display: none; position: absolute; top: 58px; left: -18px; min-width: 220px; padding: 8px;
-    background: var(--night-2); border: 1px solid #2c4160; border-radius: 8px; box-shadow: 0 12px 28px rgba(0,0,0,.3); }
+  .sub { display: none; position: absolute; top: 64px; left: -18px; min-width: 230px; padding: 8px; background: var(--deep); color: #fff; border-radius: 16px; }
   .sub-toggle[aria-expanded="true"] + .sub { display: block; }
-  .sub a { display: block; padding: 10px 12px; border-radius: 5px; }
-  .sub a:hover { background: #22344d; }
-  @media (max-width: 860px) {
-    .menu-toggle { display: flex; }
-    #menu { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: 8px 24px 20px;
-      background: var(--night); border-top: 1px solid #22344d; box-shadow: 0 16px 28px rgba(0,0,0,.3);
-      max-height: calc(100vh - 64px); overflow-y: auto; font-size: 17px; }
-    #menu.open { display: block; }
-    #menu a, .sub-toggle { display: flex; width: 100%; height: auto; min-height: 48px; align-items: center; padding: 10px 0; }
-    .sub-toggle { justify-content: space-between; }
-    #menu > *:not(:last-child) { border-bottom: 1px solid #22344d; }
-    .sub { position: static; padding: 0 0 8px 16px; background: none; border: 0; box-shadow: none; }
-    .sub a:hover { background: none; }
-  }
-
-  /* Con chi lavoro */
-  .works-with { margin-top: 32px; display: flex; gap: 8px 24px; align-items: baseline; color: var(--on-night); font-size: 16px; }
-  .works-with p { flex: none; color: var(--ice); font-weight: 600; }
-  .works-with ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 24px; }
-  @media (max-width: 860px) { .works-with { flex-direction: column; } .works-with ul { flex-direction: column; } }
-
+  .sub a { display: block; padding: 10px 14px; border-radius: 10px; }
+  .sub a:hover { background: var(--accent); color: var(--on-accent); }
+  /* Apertura */
+  .hero { padding: 0; overflow: hidden; }
+  .hero-grid { display: grid; grid-template-columns: 1.12fr 1fr; gap: 48px; align-items: center; }
+  .hero-text { padding: 56px 0 72px; }
+  .eyebrow { display: inline-block; background: var(--tint); color: var(--ink); font-weight: 700; font-size: 15px; padding: 6px 14px; border-radius: 99px; }
+  .hero h1 { font-size: clamp(32px, 4.1vw, 52px); line-height: 1.07; margin: 22px 0; font-weight: 700; }
+  .hero p.lead { font-size: 19px; color: var(--muted); max-width: 52ch; }
+  .cta { margin-top: 32px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; min-height: 52px; padding: 12px 26px; border-radius: 99px; font-weight: 700; text-decoration: none; font-size: 16px; border: 2px solid transparent; }
+  .btn.primary { background: var(--accent); color: var(--on-accent); }
+  .btn.ghost { border-color: currentColor; }
+  .portrait { position: relative; isolation: isolate; width: 100%; max-width: 500px; justify-self: end; margin: 28px 20px 76px 0; --r: 50%; }
+  .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: top; border-radius: var(--r); }
+  .portrait::before { content: ""; position: absolute; z-index: -1; inset: 0; transform: translate(20px, 20px); background: var(--accent); border-radius: var(--r); }
+  .portrait::after { content: ""; position: absolute; z-index: -2; width: 176px; height: 176px; right: -64px; bottom: -58px; background: radial-gradient(circle, var(--accent) 0 3.2px, transparent 3.7px) 0 0 / 16px 16px; }
+  .numbers { background: var(--deep); color: #fff; padding: 64px 0; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  .stat b { display: block; font-size: clamp(42px, 6vw, 76px); line-height: 1; color: var(--accent); margin-bottom: 10px; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 16px; line-height: 1.4; display: block; max-width: 22ch; }
+  .works-with { margin-top: 52px; display: flex; gap: 14px 20px; align-items: baseline; }
+  .works-with p { flex: none; font-weight: 700; }
+  .works-with ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
+  .works-with li { border: 1.5px solid currentColor; border-radius: 99px; padding: 6px 15px; font-size: 15px; font-weight: 600; background: var(--deep); }
   /* Servizi */
-  .service { display: grid; grid-template-columns: 1fr 2.4fr; gap: 24px 48px; padding: 44px 0; border-top: 1px solid #cdd9e3; }
-  .service:last-child { padding-bottom: 0; }
-  .service .icon { background: #fff; }
-  .service h3 { font-size: 24px; line-height: 1.25; }
-  .service h4 { font-size: 17px; margin-bottom: 6px; }
-  .service p { color: var(--muted); max-width: 64ch; }
-  .service .for { font-size: 15px; margin-top: 4px; }
-  .service .big { color: var(--ink); font-size: 21px; line-height: 1.4; font-weight: 600; margin-bottom: 14px; }
-  .service .grid2 { margin-bottom: 32px; }
-  .topics { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 22px; }
-  .topics li { padding: 12px 0; border-top: 1px solid #cdd9e3; }
-  .topics b, .topics span { display: block; }
-  .topics span { color: var(--muted); font-size: 16px; }
-  .service .mepa p { color: var(--on-night); }
-  @media (max-width: 860px) { .service { grid-template-columns: 1fr; padding: 36px 0; } }
-  @media (max-width: 600px) { .topics { grid-template-columns: 1fr; } }
+  .service { display: grid; grid-template-columns: 1fr 2.3fr; gap: 28px 56px; padding: 48px; border-radius: 32px; background: var(--paper); margin-bottom: 24px; }
+  .service:last-child { margin-bottom: 0; }
+  #consulenza { background: var(--tint); }
+  #business-development { background: var(--accent); color: var(--on-accent); }
+  .icon { width: 84px; height: 84px; border-radius: 50%; background: var(--deep); color: var(--accent); display: grid; place-items: center; margin-bottom: 22px; }
+  .icon svg { width: 42px; height: 42px; }
+  .service h3 { font-size: 30px; line-height: 1.1; }
+  .service h4 { font-size: 19px; margin-bottom: 6px; }
+  .service p { color: var(--muted); max-width: 62ch; }
+  #consulenza p, #business-development p { color: inherit; }
+  .service .for { font-size: 16px; margin-top: 8px; }
+  .service .big { color: var(--ink); font-size: clamp(23px, 2.6vw, 30px); line-height: 1.2; font-weight: 600; margin-bottom: 18px; }
+  .grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-bottom: 40px; }
+  .topics { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px 28px; margin-top: 20px; }
+  .topics li { display: grid; grid-template-columns: 52px 1fr; column-gap: 16px; align-content: start; }
+  .topics i { grid-row: span 2; width: 52px; height: 52px; border-radius: 50%; background: var(--tint); display: grid; place-items: center; }
+  .topics b { line-height: 1.3; }
+  .topics span { color: var(--muted); font-size: 16px; line-height: 1.45; }
+  .service .mepa { margin-top: 44px; display: flex; gap: 28px; align-items: center; background: var(--deep); color: #fff; border-radius: 24px; padding: 32px; }
+  .mepa-badge { flex: none; width: 92px; height: 92px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; font: 700 22px "Space Grotesk", sans-serif; }
+  .service .mepa h3 { font-size: 22px; margin-bottom: 8px; }
+  .service .mepa p { color: var(--on-deep); font-size: 16px; }
+  .mepa b { color: #fff; }
+  /* Dicono di me */
+  #dicono-di-me { background: var(--paper); }
+  .quotes { columns: 2; column-gap: 24px; }
+  .quote { break-inside: avoid; background: var(--bg); border-radius: 24px; padding: 32px; margin: 0 0 24px; }
+  .quote blockquote { font-size: 16px; line-height: 1.65; }
+  .quote figcaption { margin-top: 20px; font-size: 15px; }
+  .quote figcaption a { font-weight: 800; display: inline-block; }
+  .quote figcaption span { display: block; color: var(--muted); font-size: 15px; margin-top: 4px; }
+  .lead-quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px; }
+  .lead-quotes .quote { margin: 0; padding: 40px; background: var(--deep); color: #fff; display: flex; flex-direction: column; justify-content: space-between; }
+  .lead-quotes .quote + .quote { background: var(--tint); color: var(--ink); }
+  .lead-quotes blockquote { font-size: 18px; }
+  .lead-quotes .quote:first-child span { color: var(--on-deep); }
+  /* Chi sono e contatti */
+  .about { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px 64px; align-items: center; }
+  .photo { display: block; width: 100%; height: auto; border-radius: 32px; }
+  .scene { grid-column: 1 / -1; display: block; width: 100%; height: auto; border-radius: 22px; margin-bottom: 12px; }
+  .about p { margin-bottom: 20px; }
+  .facts { list-style: none; display: grid; gap: 16px; grid-column: 1 / -1; grid-template-columns: 1fr 1fr; }
+  .facts li { background: var(--paper); border-radius: 20px; padding: 20px 24px; }
+  .facts b, .facts span { display: block; line-height: 1.4; }
+  .facts span { color: var(--muted); font-size: 16px; margin-top: 4px; }
+  .contact { text-align: center; background: var(--accent); color: var(--on-accent); }
+  .contact .intro { margin: 0 auto 34px; color: inherit; font-size: 19px; }
+  .contact-links { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+  .contact .btn.primary { background: var(--deep); color: #fff; }
+  .contact .direct { margin-top: 22px; font-weight: 600; overflow-wrap: anywhere; }
+  footer { background: var(--deep); color: var(--on-deep); padding: 32px 0; font-size: 15px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  @media (max-width: 860px) {
+    section { padding: 68px 0; }
+    .hero-grid, .about, .service, .lead-quotes { grid-template-columns: 1fr; }
+    .hero-grid { gap: 0; } .about { gap: 32px; } .photo { order: 1; } .facts { order: 2; } .quotes { columns: 1; }
+    .hero-text { padding: 20px 0 28px; } .hero h1 { margin: 16px 0; } .hero p.lead { font-size: 17px; } .cta { margin-top: 24px; gap: 10px; }
+    .hero-grid { position: relative; isolation: isolate; }
+    .hero-grid::after { content: ""; position: absolute; z-index: -1; left: calc(min(74vw, 340px) - 48px); top: 24px; width: 144px; height: 160px;
+      background: radial-gradient(circle, var(--accent) 0 3.2px, transparent 3.7px) 0 0 / 16px 16px; }
+    .hero-text { padding: 24px 0 56px; }
+    .portrait { order: -1; width: min(74vw, 340px); margin: 8px 0 14px; justify-self: start; }
+    .portrait::before { transform: translate(12px, 12px); }
+    .portrait::after { display: none; }
+    .numbers { padding: 48px 0; } .stats { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
+    .works-with { flex-direction: column; margin-top: 40px; }
+    .service { padding: 32px 24px; border-radius: 26px; }
+    .lead-quotes .quote, .quote { padding: 28px 24px; } .lead-quotes .quote { gap: 4px; }
+    .menu-toggle { display: flex; }
+    #menu { display: none; position: absolute; top: 100%; left: 0; right: 0; padding: 8px 24px 24px; background: var(--bg);
+      max-height: calc(100vh - 72px); overflow-y: auto; font-size: 19px; box-shadow: 0 24px 30px rgba(0,0,0,.18); }
+    #menu.open { display: block; }
+    #menu a, .sub-toggle { display: flex; width: 100%; height: auto; min-height: 52px; align-items: center; padding: 10px 0; }
+    .sub-toggle { justify-content: space-between; }
+    .sub { position: static; padding: 0 0 8px 16px; background: none !important; color: inherit; }
+    .sub a:hover { background: none; color: inherit; }
+  }
+  @media (max-width: 600px) {
+    .wrap { padding: 0 20px; } .grid2, .topics, .facts { grid-template-columns: 1fr; }
+    .btn { padding: 12px 20px; } .service .mepa { flex-direction: column; align-items: flex-start; padding: 26px 22px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sub-toggle svg { transition: none; } }
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#">Irene Vetrò</a>
+    <a class="brand" href="#"><svg viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect class="mark-bg" width="64" height="64" rx="16"/><path class="mark-l" stroke-width="6" d="M16 21v25M10.500 48h11M29 21l10 25 9-22"/><g class="mark-g" stroke-width="3.500"><path d="M48 24l-3.500-7.500 3-5M48 24l7.500-3.500 1.500-5.500"/></g><g class="mark-j" stroke-width="2"><circle cx="29" cy="20" r="4.500"/><circle cx="39" cy="46" r="5"/><circle cx="48" cy="24" r="4"/></g></svg>Irene Vetrò</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
       <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="cross" d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
@@ -215,7 +190,7 @@
   <section class="hero">
     <div class="wrap">
       <div class="hero-grid">
-      <div>
+      <div class="hero-text">
       <div class="eyebrow">Ingegnera e formatrice</div>
       <h1>Aiuto aziende, centri di ricerca, università e scuole a portare AI, robotica e automazione nel loro lavoro</h1>
       <p class="lead">Sono Irene Vetrò. Progetto soluzioni tecniche, formo le persone che le useranno e affianco le aziende che vogliono portarle sul mercato.</p>
@@ -224,9 +199,14 @@
         <a class="btn ghost" href="#servizi">Scopri i servizi</a>
       </div>
       </div>
-      <img class="portrait" src="img/irene-vetro.jpg" alt="Ritratto di Irene Vetrò" width="440" height="420">
+      <div class="portrait"><img src="img/irene-ritratto.webp" alt="Ritratto di Irene Vetrò" width="1300" height="1300" fetchpriority="high"></div>
       </div>
 
+    </div>
+  </section>
+
+  <section class="numbers motif" aria-label="Numeri e clienti">
+    <div class="wrap">
       <div class="stats">
         <div class="stat"><b>10+</b><span>anni di esperienza</span></div>
         <div class="stat"><b>1.000+</b><span>ore di formazione erogate</span></div>
@@ -264,6 +244,7 @@
       </article>
 
       <article class="service" id="formazione">
+        <img class="scene" src="img/irene-lezione-robot.webp" alt="Irene Vetrò spiega un robot industriale a un gruppo in formazione" width="1800" height="1138" loading="lazy">
         <div>
           <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg></div>
           <h3>Formazione</h3>
@@ -283,12 +264,12 @@
           </div>
           <h4>I temi dei corsi, in aula, in azienda o online</h4>
           <ul class="topics">
-            <li><b>Automazione industriale</b><span>Come comunicano macchine, sensori e sistemi in fabbrica</span></li>
-            <li><b>Robotica industriale e collaborativa</b><span>Programmazione, simulazione e sicurezza</span></li>
-            <li><b>AI e robotica</b><span>L'intelligenza artificiale applicata ai robot</span></li>
-            <li><b>AI e Big Data</b><span>Raccogliere, gestire e valorizzare i dati aziendali</span></li>
-            <li><b>Python</b><span>Automatizzare attività e analizzare dati</span></li>
-            <li><b>LabVIEW</b><span>Dai fondamenti all'architettura di progetti complessi</span></li>
+            <li><i aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l6 4v-4l6 4V4h6v17zM7 17.500h2M12 17.500h2M17 17.500h1"/></svg></i><b>Automazione industriale</b><span>Come comunicano macchine, sensori e sistemi in fabbrica</span></li>
+            <li><i aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h8M8 21v-4M8.700 13.300L12 7M14 6l5 2M19 8l2.500-1.500M19 8l1 3"/><circle cx="8" cy="15" r="2"/><circle cx="12.500" cy="5.500" r="1.700"/></svg></i><b>Robotica industriale e collaborativa</b><span>Programmazione, simulazione e sicurezza</span></li>
+            <li><i aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M9 16.500h6M2 13v3M22 13v3"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="12.500" r="1"/><circle cx="15" cy="12.500" r="1"/></svg></i><b>AI e robotica</b><span>L'intelligenza artificiale applicata ai robot</span></li>
+            <li><i aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.700 3.600 3 8 3s8-1.300 8-3V5M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></svg></i><b>AI e Big Data</b><span>Raccogliere, gestire e valorizzare i dati aziendali</span></li>
+            <li><i aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 4l-3 16"/></svg></i><b>Python</b><span>Automatizzare attività e analizzare dati</span></li>
+            <li><i aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="7" height="6" rx="1.500"/><rect x="2" y="15" width="7" height="6" rx="1.500"/><path d="M15 8l7 4.500-7 4.500zM9 7h3v3.500h3M9 18h3v-3.500h3"/></svg></i><b>LabVIEW</b><span>Dai fondamenti all'architettura di progetti complessi</span></li>
           </ul>
         <div class="mepa">
           <div class="mepa-badge">MePA</div>
@@ -318,7 +299,7 @@
     <div class="wrap">
       <h2>Dicono di me</h2>
       <p class="intro">Il parere dei clienti con cui ho lavorato e alcune delle raccomandazioni che colleghe, colleghi e partner mi hanno lasciato su LinkedIn, nella loro versione originale in inglese.</p>
-      <div class="quotes">
+      <div class="lead-quotes">
         <figure class="quote">
           <blockquote>«Irene ha portato nei nostri laboratori professionalità, competenza tecnica e un approccio strutturato alla formazione. La sua capacità di trasferire conoscenze, condividere esperienze concrete e trasmettere un metodo di lavoro rappresenta un valore che va oltre l’apprendimento delle singole tecnologie. Un’esperienza formativa che lascia competenze e strumenti applicabili anche alle sfide future.»</blockquote>
           <figcaption><a href="https://www.linkedin.com/in/danilobonanno/" target="_blank" rel="noopener">Danilo Luigi Bonanno</a><span>Tecnologo INFN presso i Laboratori Nazionali del Sud</span></figcaption>
@@ -327,6 +308,8 @@
           <blockquote>«Irene ci ha accompagnato nel percorso di crescita di IdeAcademy, contribuendo a definirne il modello organizzativo e sviluppare l’offerta formativa. Grazie alle sue competenze manageriali e alla conoscenza ingegneristica delle tecnologie industriali, ci ha supportato nella crescita del team, nella progettazione di nuovi corsi e nello sviluppo dell’Academy. Abbiamo apprezzato soprattutto la sua capacità di trasformare le idee in progetti concreti, mettendo in relazione competenze tecniche, formazione e mondo industriale.»</blockquote>
           <figcaption><a href="https://www.linkedin.com/in/francesco-blumetti-72615423/" target="_blank" rel="noopener">Francesco Blumetti</a><span>CEO · IDEATIVA Srl</span></figcaption>
         </figure>
+        </div>
+      <div class="quotes">
         <figure class="quote">
           <blockquote lang="en">“Over the past few years, I have had the pleasure of collaborating with Irene within the association “Donne 4.0,” which is dedicated to empowering women through technology. She is a highly qualified professional with great intuition, an exceptional ability to motivate others, and excellent communication skills. She possesses solid experience in robotics and education, as well as a proven track record in building and leading teams—effectively leveraging each individual’s potential to achieve shared goals, just as she currently does within our association’s Youth Committee. As a professional with a STEM background myself, I have found it incredibly rewarding to work alongside Irene on outreach events and training projects focused on AI applications across various sectors, including industry and automation. Irene possesses a strong drive to learn and grow, combined with a positive and empathetic approach that will be a tremendous asset throughout her future career. I highly recommend Irene for any management role.”</blockquote>
           <figcaption><a href="https://www.linkedin.com/in/patrizia-palazzi/" target="_blank" rel="noopener">Patrizia Palazzi</a><span>Business Development e Strategic Account Management in ambito Healthcare · Board Member</span></figcaption>
@@ -350,6 +333,7 @@
 
   <section id="chi-sono" class="alt">
     <div class="wrap about">
+      <img class="photo" src="img/irene-evento.webp" alt="Irene Vetrò parla con due persone durante un evento" width="1800" height="1203" loading="lazy">
       <div>
         <h2>Chi sono</h2>
         <p>Sono un'ingegnera bio-robotica e meccatronica e dal 2021 lavoro in proprio. Affianco aziende, centri di ricerca, università e scuole quando devono progettare un sistema, farlo funzionare o insegnare a usarlo. Ci sono arrivata passando dalla robotica chirurgica alla Scuola Superiore Sant'Anna di Pisa e dall'industria, tra Milano e Londra. Credo che la tecnologia debba essere accessibile a tutte e tutti: per questo promuovo le discipline STEM e l'empowerment femminile nel settore tecnologico.</p>
@@ -364,7 +348,7 @@
     </div>
   </section>
 
-  <section id="contatti" class="alt contact">
+  <section id="contatti" class="contact motif">
     <div class="wrap">
       <h2>Parliamo del tuo progetto</h2>
       <p class="intro">Un sistema da automatizzare, un corso per il tuo team o per la tua scuola, una tecnologia da portare sul mercato: scrivimi e ne parliamo.</p>
@@ -372,7 +356,7 @@
         <a class="btn primary" href="mailto:irenevetro.professional@gmail.com">Scrivimi un'email</a>
         <a class="btn ghost phone" href="tel:+393757049772">Chiamami</a>
       </div>
-      <p style="margin-top:16px;color:var(--muted);font-size:15px">irenevetro.professional@gmail.com · <span style="white-space:nowrap">+39 375 704 9772</span></p>
+      <p class="direct">irenevetro.professional@gmail.com · <span style="white-space:nowrap">+39 375 704 9772</span></p>
     </div>
   </section>
 </main>
@@ -383,6 +367,7 @@
     <span><a href="https://www.linkedin.com/in/irene-vetro/" target="_blank" rel="noopener">LinkedIn</a> · Privacy policy (in arrivo)</span>
   </div>
 </footer>
+
 
 <script>
   (() => {
@@ -414,6 +399,24 @@
     });
     mobile.addEventListener('change', () => setMenu(false));
   })();
+
+  // Numeri che salgono quando entrano nello schermo
+  (() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      const el = e.target, end = +el.textContent.replace(/\D/g, ''), t0 = performance.now();
+      const step = t => {
+        const k = Math.min(1, Math.max(0, (t - t0) / 1200)), n = Math.round(end * (1 - (1 - k) ** 3));
+        el.textContent = String(n).replace(/\B(?=(\d{3})+$)/g, '.') + '+';
+        if (k < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }), { threshold: .6 });
+    document.querySelectorAll('.stat b').forEach(b => io.observe(b));
+  })();
+
 </script>
 
 </body>
